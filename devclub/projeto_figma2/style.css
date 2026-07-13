@@ -1,0 +1,128 @@
+.link-header {
+    width: 87px;
+    height: 20px;
+    margin-left: 42px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-family: poppins;
+    font-size: 19px;
+    color: #17233D;
+    margin-bottom: 0px;
+    font-weight: 500;
+}
+
+.button-header {
+    width: 124px;
+    height: 51px;
+    margin-left: 42px;
+    margin-top: 47px;
+    background: #6FBF44;
+    border-radius: 40px;
+    border: none;
+    color: #FFFFFF;
+    font-size: 19px;
+    cursor: pointer;
+    font-family: poppins;
+    box-shadow: 5px 5px 10px gray;
+    font-weight: 500;
+
+}
+
+
+
+h1 {
+    font-family: poppins;
+    color: #161A49;
+    width: 582px;
+    font-size: 62px;
+    line-height: 82px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    margin-top: -89px;
+}
+
+
+
+p {
+    font-family: poppins;
+    color: #4B505A;
+    width: 582px;
+    font-size: 18px;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+
+
+.link-section {
+    font-family: poppins;
+    cursor: pointer;
+    color: #6FBF44;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    /* alinha verticalmente */
+    margin-top: 140px;
+    /* adiciona espaço acima do main */
+    margin-left: 90px;
+}
+
+section {
+    margin-left: 100px;
+    /* espaço entre a imagem e o texto */
+
+}
+
+@media screen and (max-width: 645px) {
+    
+@media screen and (max-width: 768px) {
+    /* Alinha o conteúdo verticalmente em vez de lado a lado */
+    main {
+        flex-direction: column; 
+        margin-top: 40px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    section {
+        margin-left: 0; /* Remove o espaço lateral no celular */
+        margin-top: 30px; /* Adiciona espaço no topo entre imagem/texto */
+        text-align: center; /* Opcional: centraliza o texto no mobile */
+    }
+
+    /* Reduz o tamanho gigante dos títulos nos celulares */
+    h1 {
+        font-size: 32px; 
+        line-height: 42px;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    /* Ajustes do Cabeçalho para Mobile */
+    .link-header {
+        margin-left: 15px;
+        font-size: 16px;
+    }
+
+    .button-header {
+        margin-left: 15px;
+        margin-top: 20px;
+        width: 110px;
+        height: 45px;
+        font-size: 16px;
+    }
+}
+
+
+
+
+
+}
