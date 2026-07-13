@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+header {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 2px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2px;
+}
+
+.header-logo {
+    display: flex;
+    align-items: center;
+    margin-left: 100px;
+}
+
+.header-logo-img {
+    width: 85px;
+    height: 85px;
+    margin-right: 20px;
+    /* display: flex; */
+    /* display: inline-block; */
+}
+
+
+.header-logo-tagline {
+    font-size: 20px;
+    font-weight: 880;
+    display: flex;
+    /* display: inline-block; */
+    color: #d3af37;
+}
+
+
+.header-logo-text {
+    font-size: 20px;
+    display: flex;
+    font-weight: 700;
+    color: #1616ac;
+    line-height: 0.8;
+    margin-right: 10px;
+    border: 3px inset #d3af37;
+    padding: 1.7px;
+}
+
+.header-link {
+    color: #ffffffee;
+    text-decoration: none;
+    margin-left: 65px;
+    font-size: 25px;
+    margin-right: 40px;
+    padding: 0px;
+    margin-bottom: 10px;
+    text-align: center;
+    letter-spacing: normal;
+}
+
+.header-link:hover {
+    color: #d3af37;
+    text-decoration: underline;
+    border-radius: 100%;
+    background-color: #1a1a1a;
+    font-weight: bold;
+}
+
+.header-links {
+    display: flex;
+    gap: 20px;
+    color: #fff;
+    text-decoration: none;
+    margin: auto;
+    padding: auto;
+    align-items: center;
+    text-align: center;
+    /* margin-left: 0px;
+    font-size: 25px;
+    margin-right: 40px;
+    padding: 0px;
+    margin-bottom: 10px; */
+
+}
+
+#login {
+    background-color: #d3af375d;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 22px;
+    box-shadow: 0px 4px 6px rgba(16, 16, 75, 0.397);
+    /* margin-left: 20px; */
+    margin-bottom: 10px;
+    /* margin-top: px; */
+    text-align: center;
+}
+
+#login:hover {
+    background-color: #d3af37;
+    color: #000;
+    text-decoration: wavy;
+    /* box-shadow: 10px 10px 140px rgb(185, 163, 37); */
+    font-weight: bold;
+    box-shadow: 10px 10px 140px rgb(47, 0, 255);
+
+}
+
+.header-link-whatsapp {
+    background: #37aa1d;
+    text-decoration: none;
+    margin-left: 10px;
+    font-size: 5px;
+    margin-right: 200px;
+    padding: 15px;
+    /* clip-path: polygon(0 0, 100% 0, 100% 88%, 90% 100%, 85% 88%, 0 88%); */
+    border-radius: 20px;
+}
+
+.header-link-whatsapp:hover {
+    background-color: #2fb41491;
+    color: #000;
+    text-decoration: wavy;
+    font-weight: bold;
+    border: 3px inset #51a35c;
+
+}
+
+.header-link-2 {
+    text-decoration: wavy;
+    margin-left: 0px;
+    font-size: 20px;
+    margin-right: 0px;
+    padding: 0px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.hero-title {
+    font-size: 50px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #111111 ;
+    margin-top: 20px;
+    margin-left: 35%;
+    background-color: #d3af37;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+.hero-description {
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #4A4A4A ;
+    margin-top: 20px;
+    margin-left: 20%;
+    display: flex;
+    border-radius: 10px;
+    padding: 10px;
+}
